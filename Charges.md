@@ -13,7 +13,7 @@ the syntax of the blazon (much).  Here are some typical charges:
 
 | _Roundel_ | _Annulet_ | _Lozenge_ | _Billet_ | _Crescent_ |
 |:----------|:----------|:----------|:---------|:-----------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_roundel_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_roundel_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_an_annulet_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_an_annulet_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_lozenge_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_lozenge_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_billet_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_billet_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_crescent_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_crescent_azure.png) |
+| [[img/or_a_roundel_azure.png]] | [[img/or_an_annulet_azure.png]] | [[img/or_a_lozenge_azure.png]] | [[img/or_a_billet_azure.png]] | [[img/or_a_crescent_azure.png]] |
 
 Charges are blazoned like we saw with [Ordinaries](Ordinaries.md).  The shields above were
 blazoned _Or a roundel azure_, and so forth.  The color **follows** the
@@ -25,7 +25,7 @@ Charges are often found in groups of more than one charge (of the same kind):
 
 | _2 roundels_ | _5 annulets_ | _3 escutcheons_ | _6 billets_ | _7 mascles_ |
 |:-------------|:-------------|:----------------|:------------|:------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_2_roundels_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_2_roundels_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_5_annulets_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_5_annulets_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_3_escutcheons_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_3_escutcheons_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_6_billets_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_6_billets_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_7_mascles_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_7_mascles_azure.png) |
+| [[img/or_2_roundels_azure.png]] | [[img/or_5_annulets_azure.png]] | [[img/or_3_escutcheons_azure.png]] | [[img/or_6_billets_azure.png]] | [[img/or_7_mascles_azure.png]] |
 
 As you can see, the charges are arranged in some fashion when there is more
 than one of them.  There is a default arrangement, at least for fairly
@@ -35,9 +35,9 @@ number per row:
 
 | _Or 3 triangles in pale azure_ | _Or 4 escutcheons in bend azure_ | _Or 5 annulets in cross azure_ | _Or 5 billets in fess azure_ |
 |:-------------------------------|:---------------------------------|:-------------------------------|:-----------------------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_3_triangles_in_pale_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_3_triangles_in_pale_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_4_escutcheons_in_bend_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_4_escutcheons_in_bend_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_5_annulets_in_cross_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_5_annulets_in_cross_azure.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_5_billets_in_fess_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_5_billets_in_fess_azure.png) |
+| [[img/or_3_triangles_in_pale_azure.png]] | [[img/or_4_escutcheons_in_bend_azure.png]] | [[img/or_5_annulets_in_cross_azure.png]] | [[img/or_5_billets_in_fess_azure.png]] |
 | _Or 7 mullets azure 1 4 and 2_ | _Or 6 fleurs-de-lis azure 2 2 and 2_ | _Or 5 roundels azure 1 1 and 3_ | _Or 4 annulets azure 3 and 1_ |
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_7_mullets_azure_1_4_and_2.png](http://pyblazon.googlecode.com/svn/wiki/img/or_7_mullets_azure_1_4_and_2.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_6_fleurs-de-lis_azure_2_2_and_2.png](http://pyblazon.googlecode.com/svn/wiki/img/or_6_fleurs-de-lis_azure_2_2_and_2.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_5_roundels_azure_1_1_and_3.png](http://pyblazon.googlecode.com/svn/wiki/img/or_5_roundels_azure_1_1_and_3.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_4_annulets_azure_3_and_1.png](http://pyblazon.googlecode.com/svn/wiki/img/or_4_annulets_azure_3_and_1.png) |
+| [[img/or_7_mullets_azure_1_4_and_2.png]] | [[img/or_6_fleurs-de-lis_azure_2_2_and_2.png]] | [[img/or_5_roundels_azure_1_1_and_3.png]] | [[img/or_4_annulets_azure_3_and_1.png]] |
 
 See how it works?
 
@@ -94,6 +94,6 @@ To use an external image as a charge, enclose the URL with <> signs.
 
 | _Ermine a_ <`http://us.i1.yimg.com/us.yimg.com/i/ww/beta/y3.gif`> _proper_ | _Azure six_ <`http://quality.mozilla.org/files/qmo_firefox_logo.png`> _proper_ | _Or two_ <`http://www.kli.org/pics/KLIlogo.gif`> _per saltire gules and azure_ |
 |:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------|:-------------------------------------------------------------------------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/ermine_a_Yahoo_proper.png](http://pyblazon.googlecode.com/svn/wiki/img/ermine_a_Yahoo_proper.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/azure_6_FF_proper.png](http://pyblazon.googlecode.com/svn/wiki/img/azure_6_FF_proper.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_2_KLI_per_saltire_gules_and_azure.png](http://pyblazon.googlecode.com/svn/wiki/img/or_2_KLI_per_saltire_gules_and_azure.png) |
+| [[img/ermine_a_Yahoo_proper.png]] | [[img/azure_6_FF_proper.png]] | [[img/or_2_KLI_per_saltire_gules_and_azure.png]] |
 
 ## On to [Charges on Charges and Ordinaries](ChargesOnCharges.md) ##
