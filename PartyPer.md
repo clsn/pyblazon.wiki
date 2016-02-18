@@ -56,4 +56,4 @@ though, since the colors alternate.
 | [[img/gyronny_or_and_sable.png]] | [[img/gyronny_of_twelve_or_and_sable.png]] | [[img/gyronny_of_32_or_and_sable.png]] |
 
 
-## Move on to [Ordinaries](Ordinaries.md) ##
+## Move on to [Ordinaries](Ordinaries) ##
