@@ -39,4 +39,4 @@ perfectly done.
 
 Note that _bars gemelles_ are **pairs** of narrow bars.
 
-## On to [Charges](Charges.md) ##
+## On to [Charges](Charges) ##
