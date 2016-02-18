@@ -96,4 +96,4 @@ To use an external image as a charge, enclose the URL with <> signs.
 |:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------|:-------------------------------------------------------------------------------|
 | [[img/ermine_a_Yahoo_proper.png]] | [[img/azure_6_FF_proper.png]] | [[img/or_2_KLI_per_saltire_gules_and_azure.png]] |
 
-## On to [Charges on Charges and Ordinaries](ChargesOnCharges.md) ##
+## On to [Charges on Charges and Ordinaries](ChargesOnCharges) ##
