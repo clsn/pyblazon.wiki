@@ -7,7 +7,7 @@ fairly naturally:
 
 | _Or a bend gules between two lozenges sable_ | _Or a chevron gules between three roundels sable_ | _Or a fess wavy gules between three mullets sable_ | _Or a cross gules between four billets sable_ |
 |:---------------------------------------------|:--------------------------------------------------|:---------------------------------------------------|:----------------------------------------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_bend_gules_between_two_lozenges_sable.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_bend_gules_between_two_lozenges_sable.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_chevron_gules_between_three_roundels_sable.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_chevron_gules_between_three_roundels_sable.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_fess_wavy_gules_between_three_mullets_sable.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_fess_wavy_gules_between_three_mullets_sable.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_a_cross_gules_between_four_billets_sable.png](http://pyblazon.googlecode.com/svn/wiki/img/or_a_cross_gules_between_four_billets_sable.png) |
+| [[img/or_a_bend_gules_between_two_lozenges_sable.png]] | [[img/or_a_chevron_gules_between_three_roundels_sable.png]] | [[img/or_a_fess_wavy_gules_between_three_mullets_sable.png]] | [[img/or_a_cross_gules_between_four_billets_sable.png]] |
 
 "Between" is the most natural term to use; "and" will also work.  Some
 attempt will be made to arrange the charges around the ordinary in an
@@ -19,7 +19,8 @@ You can place charges **on** ordinaries as well, or on other charges.  If there 
 
 | _Or on a roundel sable a mullet argent_ | _Or on a bend sable three fleurs de lis argent_ | _Or on an escutcheon sable three triangles argent in bend_ | _Or on a roundel sable three mullets argent 1 and 2_ |
 |:----------------------------------------|:------------------------------------------------|:-----------------------------------------------------------|:-----------------------------------------------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_roundel_sable_a_mullet_argent.png](http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_roundel_sable_a_mullet_argent.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_bend_sable_three_fleurs_de_lis_argent.png](http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_bend_sable_three_fleurs_de_lis_argent.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_on_an_escutcheon_sable_three_triangles_argent_in_bend.png](http://pyblazon.googlecode.com/svn/wiki/img/or_on_an_escutcheon_sable_three_triangles_argent_in_bend.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_roundel_sable_three_mullets_argent_1_and_2.png](http://pyblazon.googlecode.com/svn/wiki/img/or_on_a_roundel_sable_three_mullets_argent_1_and_2.png) |
+| [[img/or_on_a_roundel_sable_a_mullet_argent.png]] | [[img/or_on_a_bend_sable_three_fleurs_de_lis_argent.png]] | [[img/or_on_an_escutcheon_sable_three_triangles_argent_in_bend.png]] | [[img/or_on_a_roundel_sable_three_mullets_argent_1_and_2.png]] |
+
 
 
 Several things to note here:
@@ -39,7 +40,7 @@ word it this way:
 
 | _Or three roundels sable each charged with a mullet argent_ | _Or six escutcheons sable each charged with a bend argent_ | _Or three roundels sable in bend each charged with two triangles argent in pale_ | _Or four escutcheons sable 1 1 and 2 each charged with five roundels argent 3 and 2_ |
 |:------------------------------------------------------------|:-----------------------------------------------------------|:---------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
-| ![http://pyblazon.googlecode.com/svn/wiki/img/or_three_roundels_sable_each_charged_with_a_mullet_argent.png](http://pyblazon.googlecode.com/svn/wiki/img/or_three_roundels_sable_each_charged_with_a_mullet_argent.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_six_escutcheons_sable_each_charged_with_a_bend_argent.png](http://pyblazon.googlecode.com/svn/wiki/img/or_six_escutcheons_sable_each_charged_with_a_bend_argent.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_three_roundels_sable_in_bend_each_charged_with_two_triangles_argent_in_pale.png](http://pyblazon.googlecode.com/svn/wiki/img/or_three_roundels_sable_in_bend_each_charged_with_two_triangles_argent_in_pale.png) | ![http://pyblazon.googlecode.com/svn/wiki/img/or_four_escutcheons_sable_1_1_and_2_each_charged_with_five_roundels_argent_3_and_2.png](http://pyblazon.googlecode.com/svn/wiki/img/or_four_escutcheons_sable_1_1_and_2_each_charged_with_five_roundels_argent_3_and_2.png) |
+| [[img/or_three_roundels_sable_each_charged_with_a_mullet_argent.png]] | [[img/or_six_escutcheons_sable_each_charged_with_a_bend_argent.png]] | [[img/or_three_roundels_sable_in_bend_each_charged_with_two_triangles_argent_in_pale.png]] | [[img/or_four_escutcheons_sable_1_1_and_2_each_charged_with_five_roundels_argent_3_and_2.png]] |
 
 Note that there can be one or more sub-charges on each charge, and that the
 main charges can be arranged one way while the sub-charges are arranged
