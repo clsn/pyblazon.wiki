@@ -50,5 +50,5 @@ a limitation found in heraldry in general: you're not supposed to be doing
 that.  (There may be a way to get pyBlazon to do it, but that doesn't make
 it right).
 
-## Back to BlazonIntro ##
-## Back to Wiki HomePage ##
+## Back to [BlazonIntro](BlazonIntro) ##
+## Back to [Wiki HomePage](Home) ##
