@@ -81,6 +81,6 @@ See how to combine these on the PartyPer page, or if you don't want to get
 more complicated backgrounds but want to see how to place shapes **on** the
 background, look at the [Ordinaries](Ordinaries.md) or [Charges](Charges.md) page.
 
-## PartyPer -- for more complex treatments ##
+## [PartyPer](PartyPer) -- for more complex treatments ##
 ## [Ordinaries](Ordinaries) -- for putting big shapes across the shield ##
 ## [Charges](Charges) -- for putting individual shapes and objects on the shield ##
