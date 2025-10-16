@@ -96,4 +96,11 @@ To use an external image as a charge, enclose the URL with <> signs.
 |:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------|:-------------------------------------------------------------------------------|
 | [[img/ermine_a_Yahoo_proper.png]] | [[img/azure_6_FF_proper.png]] | [[img/or_2_KLI_per_saltire_gules_and_azure.png]] |
 
+## Text Charges ##
+
+PyBlazon now understands charges surrounded by double-quote characters (`"`) as
+_text_ charges.  So you can say _Sable a "hello!" argent_.  Which is cute and all,
+but the real power comes in when you realize that this means _all_ the emoji and
+unicode symbols are now valid charges!  Examples to follow someday.
+
 ## On to [Charges on Charges and Ordinaries](ChargesOnCharges) ##
